@@ -80,7 +80,7 @@ public class TokoManager {
         if(!file.exists()) {
             System.out.println("Membuat data produk awal.....");
 
-            daftarProduk = Main,buatProdukContoh();
+            daftarProduk = Main.buatProdukContoh();
 
             simpanProduk(daftarProduk);
 
