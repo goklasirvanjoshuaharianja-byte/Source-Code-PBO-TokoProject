@@ -2,15 +2,15 @@ package com.toko.produk;
 
 import java.io.Serializable;
 
-public class Produk Implement Serializable {
-    private static final long serialVersionUID = 11;
+public class Produk implements Serializable {
+
+    private static final long serialVersionUID = 1L;
 
     private String nama;
     private double harga;
     protected int stok;
 
     // Constructor
-
     public Produk(String nama, double harga, int stok) {
         this.nama = nama;
         this.harga = harga;
@@ -22,7 +22,7 @@ public class Produk Implement Serializable {
         return nama;
     }
 
-    // Setter nama 
+    // Setter nama
     public void setNama(String nama) {
         this.nama = nama;
     }
@@ -32,7 +32,7 @@ public class Produk Implement Serializable {
         return harga;
     }
 
-    // Setter harga 
+    // Setter harga
     public void setHarga(double harga) {
         this.harga = harga;
     }
@@ -49,8 +49,8 @@ public class Produk Implement Serializable {
 
     @Override
     public String toString() {
-        return "Nama : " + nama +
-                    ", Harga : " + harga +
-                    ", Stok : " + stok; 
+        return "Nama: " + nama
+                + ", Harga: " + harga
+                + ", Stok: " + stok;
     }
 }
